@@ -1,0 +1,234 @@
+GAMEHUB — TEAM T263
+SARAN S — 42 DEVELOPMENT PHASE PROMPTS
+
+This Notepad file contains 21 sequential copy-paste prompts for each of your two games.
+
+
+
+PHASE 01 — PROJECT FOUNDATION AND CANVAS SETUP
+
+Build Canoe Challenge G0263 as a single-screen 2D HTML5 Canvas racing/vehicle game. Create exactly index.html, style.css and script.js as main source files. Initialize responsive Canvas scaling, centralized configuration, custom game-state variables, a delta-time requestAnimationFrame loop, input handling and asset loading. Prepare separate Level 1 and Level 2 configurations and modular classes inside script.js. Create an initial river scene and verify launch without console errors.
+
+
+PHASE 02 — RIVER ENVIRONMENT AND VISUAL DESIGN
+
+Create a polished 2D river environment with riverbanks, flowing water, layered scenery, rocks, logs, buoys and a visible finish area. Use animated water and directional flow cues to communicate currents. Keep the canoe, obstacles, current zones, finish and HUD visible in a single-screen composition. Avoid visual clutter.
+
+
+PHASE 03 — CANOE AND PLAYER MOVEMENT
+
+Create the canoe sprite and implement responsive vehicle-like movement. Add forward velocity, steering, acceleration, deceleration, inertia and river-channel boundaries. The canoe must feel like a boat moving through water, not a walking character. Use delta-time-based physics and prevent the canoe from leaving the playable channel.
+
+
+PHASE 04 — KEYBOARD AND MOUSE CONTROLS
+
+Implement keyboard and mouse input for steering and paddling. Provide clear on-screen control instructions, input-state tracking, pointer coordinate conversion where needed, focus handling and prevention of duplicate actions. Ensure keyboard controls are fully playable and mouse controls provide useful steering or paddle interaction. Test all input paths.
+
+
+PHASE 05 — RIVER CURRENT ZONES
+
+Implement river-current zones with defined direction and strength. Currents must influence canoe velocity consistently. Display water-flow cues so players can identify favorable and unfavorable currents. Let players use favorable currents to gain progress while compensating for opposing or cross currents. Use delta-time-based force calculations.
+
+
+PHASE 06 — PADDLING TIMING MECHANIC
+
+Create a meaningful paddling-timing mechanic with a visible rhythm cue or timing window. Well-timed paddle strokes should produce more efficient forward thrust; early or late strokes should be less efficient. Provide clear feedback for successful, early and late strokes. Ensure missed strokes do not make progress impossible.
+
+
+PHASE 07 — CANOE-CURRENT INTERACTION AND HANDLING
+
+Integrate paddling, steering, inertia and current forces into one coherent movement model. Define how paddle strokes affect speed and direction while currents influence drift. Add smooth recovery from drift and prevent unstable velocity. Tune movement so skilled timing and current use are both important to reaching the finish.
+
+
+PHASE 08 — STATIC OBSTACLE SYSTEM
+
+Create static river obstacles such as rocks, logs and buoys. Implement custom sprite collision detection with accurate hitboxes. Collisions should apply consistent penalties such as speed reduction or a short recovery delay. Provide impact feedback and prevent the canoe from passing through obstacles.
+
+
+PHASE 09 — SCORE, TIMER AND PROGRESS TRACKING
+
+Implement score, timer and progress tracking. Reward efficient paddling, good timing, smart current use and obstacle avoidance. Display score and elapsed or remaining time in the HUD. Define scoring rules clearly, prevent invalid values and keep scoring secondary to the objective of reaching the finish.
+
+
+PHASE 10 — FINISH LINE AND RACE COMPLETION
+
+Implement a clear finish zone and race completion detection. The canoe must reach the finish through actual movement. Add finish-line visuals, completion feedback and a results state. Ensure the finish trigger activates only once when the canoe enters the valid finish area. Add a clear failure condition where appropriate.
+
+
+PHASE 11 — LEVEL 1 — GUIDED TWO-STEP STARTER
+
+Build Level 1 as a guided starter stage with a clear two-step river layout. Step one teaches the player to identify and use currents. Step two teaches paddling timing. Include static obstacles and a clear route to the finish. Use short contextual instructions and a calm difficulty curve. Do not introduce dynamic hazards or dual simultaneous targets in this level. Verify it is independently playable.
+
+
+PHASE 12 — LEVEL 2 — DUAL TARGETS AND DYNAMIC HAZARDS
+
+Build Level 2 as a distinct challenge. Introduce dual simultaneous targets or objectives that require the player to manage two relevant race/river demands at once while retaining the core canoe objective. Add dynamic hazards with predictable movement patterns. Require precise current usage and paddling timing. Increase challenge without making the route unfair. Do not merely reuse Level 1 with a faster timer.
+
+
+PHASE 13 — DYNAMIC HAZARD BEHAVIOR AND DUAL-TARGET LOGIC
+
+Implement Level 2 dynamic hazards with tracked position, velocity, movement pattern and collision boundaries. Implement the dual-target objective clearly in gameplay and HUD. Ensure both targets/objectives can be understood and achieved through canoe movement, current use and paddle timing. Prevent impossible hazard overlaps and ensure hazards can be avoided with skill.
+
+
+PHASE 14 — DIFFICULTY BALANCING AND LEVEL VALIDATION
+
+Balance both levels. Level 1 must teach current use and paddle timing in two clear steps against static obstacles. Level 2 must test precision with dual simultaneous targets and dynamic hazards. Tune current strength, paddle timing windows, obstacle placement, hazard speed, score and timer. Validate that every level has a fair and achievable route to the finish.
+
+
+PHASE 15 — HUD AND GAME INTERFACE
+
+Create a polished racing HUD showing score, timer, paddle timing feedback, canoe speed or progress, current direction/strength, target status and level objective. Create main menu, instructions, pause, victory, failure and restart interfaces. Use readable typography and a coherent river-racing visual identity. Do not cover the canoe or critical hazards.
+
+
+PHASE 16 — WATER, CANOE AND FEEDBACK ANIMATIONS
+
+Add smooth water flow, paddle stroke, canoe movement/tilt, wake and splash effects, current indicators, obstacle impact feedback and finish celebration animations. Tie animation to real movement and gameplay state. Avoid effects that hide obstacles or reduce visibility. Optimize rendering and particle counts.
+
+
+PHASE 17 — AUDIO AND SOUND DESIGN
+
+Add river ambience, paddle stroke sounds, splash and wake sounds, current-flow cues, obstacle collision feedback, timing success/late feedback, timer cues and finish/victory/failure sounds. Use Web Audio API or local assets. Add mute and volume controls. Ensure gameplay remains functional without audio.
+
+
+PHASE 18 — GAME STATES AND RESTART FLOW
+
+Implement loading, main menu, instructions, Level 1, Level 2, pause, victory and failure states. Centralize transitions. Pause gameplay and timers when paused. Instant restart must reset canoe position and velocity, paddle timing, current interactions, obstacles, dynamic hazards, score and timer. Prevent duplicate loops and listeners.
+
+
+PHASE 19 — SPRITE COLLISIONS AND ENGINEERING AUDIT
+
+Audit custom collisions for canoe-to-bank, canoe-to-static-obstacle, canoe-to-dynamic-hazard and canoe-to-finish interactions. Ensure hitboxes match visible sprites and remain reliable across frame rates. Prevent repeated collision penalties. Verify input, game states, timers and reset behavior. Fix bugs without removing mechanics.
+
+
+PHASE 20 — PERFORMANCE AND CODE QUALITY
+
+Optimize Canvas drawing, delta-time updates, water effects, particles, collision calculations, object management, asset loading and input handling. Prevent memory leaks, duplicate loops and unnecessary allocations. Keep code organized inside script.js and maintain exactly three main source files. Do not sacrifice gameplay quality for performance.
+
+
+PHASE 21 — COMPLETE TESTING AND FINAL PRODUCTION DELIVERY
+
+Test Level 1 two-step current and paddling tutorial, static obstacles, score/timer HUD, finish and failure. Test Level 2 dual simultaneous targets, dynamic hazards, current use, paddle timing, collision behavior and finish. Test keyboard/mouse, pause/resume, restart, transitions, assets, audio, scaling and console errors. Fix issues and verify both levels from a fresh launch. Deliver a playable browser game.
+
+
+
+========================================================================
+PLANET DEFENDER — G0199
+========================================================================
+
+GENRE: Space
+DIFFICULTY: Medium
+CORE MECHANIC: PLANET DEFENDER core mechanic
+GAME DESCRIPTION: Protect a planet from incoming objects.
+GAMEPLAY OBJECTIVE: Cleanly protect a planet from incoming objects in Planet Defender.
+LEVEL 1 FOCUS: Familiarize the player with planet defender controls in a low-hazard room centered on protecting a planet from incoming objects.
+LEVEL 2 FOCUS: Add shifting stage geometry and a countdown constraint that test full mastery of Planet Defender.
+IMPLEMENTATION: Single-screen 2D HTML5 Canvas/JavaScript with custom state variables, sprite collision and HUD state tracking.
+12-HOUR SCOPE: Two playable levels, core mechanic loop, score/timer HUD, restart button and win/lose states.
+
+
+PHASE 01 — PROJECT FOUNDATION AND CANVAS SETUP
+
+Build Planet Defender G0199 as a single-screen 2D HTML5 Canvas space game. Create exactly index.html, style.css and script.js as main source files. Initialize responsive Canvas scaling, centralized configuration, custom game-state variables, a delta-time requestAnimationFrame loop, input handling and asset loading. Prepare separate Level 1 and Level 2 configurations and modular classes inside script.js. Create an initial space scene and verify launch without console errors.
+
+
+PHASE 02 — SPACE ENVIRONMENT AND PLANET PRESENTATION
+
+Create a polished 2D space environment with a central planet, starfield, distant celestial bodies and a clear defense play area. Give the planet a strong visual identity and make its outline and health state readable. Keep planet, incoming objects, defense controls and HUD visible in a single-screen composition. Avoid visual clutter that hides threats.
+
+
+PHASE 03 — PLANET AND DEFENSE-SYSTEM SETUP
+
+Create the planet as a tracked gameplay object with position, radius, health/integrity and visual state. Create the player's defense system around or near the planet. Establish clear aiming and activation points. Keep gameplay objects within the Canvas and prepare the system for incoming-object interception.
+
+
+PHASE 04 — KEYBOARD AND MOUSE CONTROLS
+
+Implement responsive keyboard and mouse controls for aiming and activating the planet-defense mechanism. Support pointer-based aiming and an appropriate keyboard action for firing or activating defense. Add accurate Canvas coordinate conversion, input-state tracking, clear instructions and feedback. Prevent accidental repeated actions and duplicate listeners.
+
+
+PHASE 05 — INCOMING OBJECT SPAWNING
+
+Implement an incoming-object system. Create objects with position, velocity, direction, speed, type and collision boundary. Spawn threats from appropriate screen-edge or stage positions along trajectories toward the planet. Use controlled spawn timing and ensure objects are visible and trackable. Avoid unfair unavoidable spawns.
+
+
+PHASE 06 — THREAT MOVEMENT AND TRAJECTORY LOGIC
+
+Implement consistent movement and trajectory calculations for incoming objects. Threats must move toward the planet or a defined impact point. Use delta-time-based updates and ensure trajectories are predictable enough for the player to aim and intercept. Support configurable speeds and directions for level balancing.
+
+
+PHASE 07 — DEFENSE PROJECTILE OR SHIELD MECHANIC
+
+Implement the core defense action. Allow the player to fire defensive projectiles or activate the chosen defensive mechanism toward incoming threats. The action must have clear visual feedback, travel or activation behavior, and a real gameplay effect. Ensure the player can control the defense reliably with keyboard and mouse.
+
+
+PHASE 08 — INTERCEPTION AND COLLISION DETECTION
+
+Implement custom sprite collision detection between defensive actions and incoming objects. A successful interception must remove or neutralize the incoming threat and provide clear feedback. Prevent multiple hits from registering repeatedly. Ensure collision boundaries match visible sprites and remain reliable across frame rates.
+
+
+PHASE 09 — PLANET IMPACT AND HEALTH SYSTEM
+
+Implement collision detection between incoming objects and the planet. Each valid impact must reduce planet health/integrity according to consistent rules. Display health clearly and trigger failure when the planet reaches its critical state. Prevent duplicate damage from a single object and provide clear impact feedback.
+
+
+PHASE 10 — SCORE AND TIMER HUD
+
+Implement score and timer tracking. Reward successful interceptions and effective protection. Display score, remaining or elapsed time, planet health, incoming threat information and objective status in the HUD. Define consistent scoring rules and ensure HUD values remain synchronized with game state.
+
+
+PHASE 11 — LEVEL 1 — LOW-HAZARD CONTROL TUTORIAL
+
+Build Level 1 as a low-hazard starter room focused on familiarizing the player with Planet Defender controls. Introduce aiming and defense activation with a manageable number of incoming objects, slower threat movement and clear instructions. Keep the scene uncluttered and give players time to learn interception. Implement clear win/lose conditions and verify the level is independently playable.
+
+
+PHASE 12 — LEVEL 2 — SHIFTING GEOMETRY AND COUNTDOWN
+
+Build Level 2 as a distinct challenge that adds shifting stage geometry and a countdown constraint. Geometry changes must affect the play space or threat/defense paths in a clear, fair way. Introduce tighter time pressure and require mastery of aiming, defense and interception to protect the planet. Do not make it merely Level 1 with more objects.
+
+
+PHASE 13 — SHIFTING GEOMETRY BEHAVIOR
+
+Implement Level 2 geometry changes with defined states, movement or transformation timing and clear visual warnings. Geometry must meaningfully affect available paths, aiming lines or threat movement without hiding critical information. Ensure collision boundaries update with geometry and no threat becomes impossible to intercept due to an unfair configuration.
+
+
+PHASE 14 — DIFFICULTY AND WAVE BALANCING
+
+Balance incoming-object speed, spawn frequency, object variety, player defense response, planet health and Level 2 geometry timing. Level 1 must remain a low-hazard learning environment. Level 2 must test mastery under shifting geometry and countdown pressure. Ensure both levels remain challenging but fair at Medium difficulty.
+
+
+PHASE 15 — HUD AND GAME INTERFACE
+
+Create a polished space-defense HUD showing planet health, score, timer/countdown, incoming threat status, defense readiness or cooldown if used, current level and objective. Create main menu, instructions, pause, victory, failure and restart interfaces. Use readable typography and a coherent space visual identity. Do not cover incoming threats or the planet.
+
+
+PHASE 16 — SPACE AND DEFENSE VISUAL EFFECTS
+
+Add polished animations for planet rotation or atmosphere, incoming objects, defensive projectiles or shield activations, successful interceptions, planet impacts, warning states and shifting geometry. Effects must reflect actual game events. Keep threat silhouettes readable and optimize particle effects.
+
+
+PHASE 17 — AUDIO AND SOUND DESIGN
+
+Add space ambience and sound effects for incoming threat warnings, defense activation, projectile movement, successful interception, planet impact, health warnings, geometry shifts, countdown cues, victory and failure. Use Web Audio API or local assets. Add mute/volume controls and ensure gameplay remains functional without audio.
+
+
+PHASE 18 — GAME STATES AND RESTART FLOW
+
+Implement loading, main menu, instructions, Level 1, Level 2, pause, victory and failure states. Centralize transitions. Pause gameplay and countdown when paused. Instant restart must reset planet health, score, timer, incoming objects, defensive actions, spawn schedules and shifting geometry. Prevent duplicate animation loops and event listeners.
+
+
+PHASE 19 — SPRITE COLLISIONS AND ENGINEERING AUDIT
+
+Audit collisions between defensive actions and incoming objects, incoming objects and planet, and moving geometry and relevant gameplay objects. Ensure hitboxes match visible sprites and update when geometry shifts. Prevent duplicate impact damage and false interceptions. Verify input, state transitions, timer and restart behavior.
+
+
+PHASE 20 — PERFORMANCE AND CODE QUALITY
+
+Optimize Canvas rendering, delta-time updates, threat spawning, collision calculations, particle effects, object cleanup, asset loading and input handling. Prevent memory leaks, duplicate loops and unnecessary allocations. Keep code organized inside script.js and maintain exactly three main source files. Do not remove core mechanics to improve performance.
+
+
+PHASE 21 — COMPLETE TESTING AND FINAL PRODUCTION DELIVERY
+
+Test Level 1 controls, low-hazard incoming objects, aiming, defense activation, interceptions, planet health, score/timer HUD, win/lose and restart. Test Level 2 shifting geometry, countdown, threat paths, collisions, defense and planet protection. Test keyboard/mouse, pause/resume, restart, assets, audio, Canvas scaling and console errors. Fix issues and verify both levels from a fresh launch. Deliver a playable browser game.
+
+
+
